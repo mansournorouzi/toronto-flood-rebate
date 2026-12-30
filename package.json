@@ -1,0 +1,6 @@
+{
+  "name": "toronto-home-rebates",
+  "private": true,
+  "scripts": { "build": "node build.mjs" },
+  "devDependencies": { "marked": "15.0.12", "tailwindcss": "3.4.17" }
+}
