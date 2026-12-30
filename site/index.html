@@ -161,7 +161,7 @@
       <h2 class="text-xl font-extrabold text-navy-900">Four things to get right before you claim</h2>
       <ul class="mt-4 space-y-3 text-sm text-slate-700">
         <li class="flex gap-2.5"><span class="text-emerald-700 font-bold">1.</span><span><strong>Leave the backwater valve open:</strong> Get a City building permit first, and pass inspection before the floor is closed.</span></li>
-        <li class="flex gap-2.5"><span class="text-emerald-700 font-bold">2.</span><span><strong>Itemize the sump pump and battery:</strong> If they are separate, the invoice must list each one on its own line.</span></li>
+        <li class="flex gap-2.5"><span class="text-emerald-700 font-bold">2.</span><span><strong>Itemize the sump pump and battery:</strong> The invoice must list the cost of each one separately, even if the battery is built in.</span></li>
         <li class="flex gap-2.5"><span class="text-emerald-700 font-bold">3.</span><span><strong>Get a complete invoice:</strong> Keep the original electronic invoice. It must show the name and address of the licensed contractor and any sub-contractor, your property’s address, the completion date, itemized costs and "paid in full".</span></li>
         <li class="flex gap-2.5"><span class="text-emerald-700 font-bold">4.</span><span><strong>Check the licence and your City account:</strong> The contractor’s licence must be valid when the work is done, and you can’t owe the City taxes or debts when it processes your application.</span></li>
       </ul>
@@ -262,7 +262,7 @@ const WEBHOOK_URL = "https://bxuherqopinojhpkfjjd.supabase.co/functions/v1/rebat
 const ITEMS_CONFIG = [
   { id: 'backwater', name: 'Backwater Valve & Alarm', desc: '80% up to $1,600 per device (max 2 devices). Requires City building permit & inspection.', capPerUnit: 1600, maxQty: 2, minCost: 1500, maxCost: 5500, step: 100, defaultCost: 2800, defaultEnabled: true, defaultQty: 1 },
   { id: 'sump', name: 'Sump Pump & High-Water Alarm', desc: '80% up to $2,250 (max 1 device). The City asks for photos of the pump and its outdoor discharge pipe. Sewage ejector pumps are not covered.', capPerUnit: 2250, maxQty: 1, minCost: 800, maxCost: 5000, step: 100, defaultCost: 2800, defaultEnabled: true, defaultQty: 1 },
-  { id: 'battery', name: 'Sump Pump Battery Backup', desc: '80% up to $300 (max 1 device). If it is separate from the pump, the invoice must list it on its own line.', capPerUnit: 300, maxQty: 1, minCost: 250, maxCost: 1500, step: 50, defaultCost: 500, defaultEnabled: true, defaultQty: 1 },
+  { id: 'battery', name: 'Sump Pump Battery Backup', desc: '80% up to $300 (max 1 device). The invoice must list it separately from the pump, even if it is built in.', capPerUnit: 300, maxQty: 1, minCost: 250, maxCost: 1500, step: 50, defaultCost: 500, defaultEnabled: true, defaultQty: 1 },
   { id: 'assessment', name: 'Home Plumbing Assessment', desc: '80% up to $500 (one-time). Your plumber fills in the City\'s assessment form.', capPerUnit: 500, maxQty: 1, minCost: 300, maxCost: 1000, step: 25, defaultCost: 600, defaultEnabled: false, defaultQty: 1 },
   { id: 'severance', name: 'Weeping Tile Severance & Capping', desc: '80% up to $400. Disconnects the foundation drain from the City sewer.', capPerUnit: 400, maxQty: 1, minCost: 300, maxCost: 2000, step: 50, defaultCost: 600, defaultEnabled: false, defaultQty: 1 }
 ];
