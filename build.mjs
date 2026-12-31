@@ -29,8 +29,10 @@ const nav = (home, cls) => [['calculator', 'Calculator'], ['amounts', 'Amounts']
 function page({ path, title, description, body, script = '', chart = false, schema }) {
   const home = path === '/' ? '' : '/';
   const url = C.url + path;
-  const ga = C.ga ? `<script async src="https://www.googletagmanager.com/gtag/js?id=${C.ga}"></script>
-  <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','${C.ga}');</script>` : '';
+  // Visits are not counted for automated browsers, or for a browser that opened any page once with #dont-count (#count undoes it)
+  const ga = C.ga ? `<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}
+  (function(){var off=navigator.webdriver;try{if(location.hash==='#dont-count')localStorage.setItem('dont-count','1');if(location.hash==='#count')localStorage.removeItem('dont-count');off=off||localStorage.getItem('dont-count')==='1';}catch(e){off=off||location.hash==='#dont-count';}
+  if(off)return;var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=${C.ga}';document.head.appendChild(s);gtag('js',new Date());gtag('config','${C.ga}');})();</script>` : '';
   return `<!DOCTYPE html>
 <html lang="en-CA" class="scroll-smooth">
 <head>
