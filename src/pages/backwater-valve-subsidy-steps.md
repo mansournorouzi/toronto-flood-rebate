@@ -43,6 +43,8 @@ Above $2,000 per valve, the $1,600 limit applies and every extra dollar is yours
    - an itemized cost breakdown
    - the total paid, marked "paid in full"
 
+   See [what your invoice must show](/basement-flooding-subsidy-invoice) for a worked example and a message to send your contractor.
+
 ## After the work
 9. Apply online within two years of the installation. Keep copies of everything.
 10. Make sure you owe the City no taxes or debts when it processes your application.

@@ -15,6 +15,7 @@ a:focus-visible, button:focus-visible, summary:focus-visible, input[type="checkb
 .prose ul { list-style: disc; padding-left: 1.5rem; }
 .prose li { margin-top: .4rem; }
 .prose a { color: #065F46; text-decoration: underline; overflow-wrap: anywhere; }
+.prose blockquote { margin-top: .75rem; padding: .25rem 1rem 1rem; background: #ECFDF5; border: 1px solid #A7F3D0; border-radius: .75rem; }
 .prose .tbl { overflow-x: auto; }
 .prose table { width: 100%; border-collapse: collapse; font-size: .875rem; }
 .prose th, .prose td { text-align: left; padding: .6rem .75rem .6rem 0; border-bottom: 1px solid #E2E8F0; }

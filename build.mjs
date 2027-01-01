@@ -74,7 +74,7 @@ ${body}
     <div class="max-w-6xl mx-auto">
       <div class="font-bold text-navy-900 text-sm">${C.name}</div>
       <p class="mt-1 max-w-xl">Independent site. Not affiliated with the City of Toronto, and not a contractor. Figures come from the City’s Basement Flooding Protection Subsidy Program page, checked ${C.checked}. Always confirm the current rules and your property’s subsidy history with the City.</p>
-      <p class="mt-3 flex flex-wrap gap-4"><a class="underline" href="/">Subsidy calculator</a><a class="underline" href="/backwater-valve-subsidy-steps">Backwater valve steps</a><a class="underline" href="/privacy">Privacy note</a></p>
+      <p class="mt-3 flex flex-wrap gap-4"><a class="underline" href="/">Subsidy calculator</a><a class="underline" href="/backwater-valve-subsidy-steps">Backwater valve steps</a><a class="underline" href="/basement-flooding-subsidy-invoice">Invoice checklist</a><a class="underline" href="/privacy">Privacy note</a></p>
     </div>
   </footer>
   <script>
